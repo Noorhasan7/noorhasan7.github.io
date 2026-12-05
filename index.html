@@ -1,823 +1,254 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"/>
-<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Noor Hasan — Senior Operations & Strategy Leader</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"/>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet"/>
-<style>
-  :root {
-    --navy:   #0f1e2e;
-    --navy2:  #1a2e4a;
-    --teal:   #0d7377;
-    --teal2:  #14a7ac;
-    --cream:  #f5f0e8;
-    --warm:   #ede8dc;
-    --text:   #1a1a2e;
-    --muted:  #6b7a8d;
-    --line:   rgba(13,115,119,0.2);
-    --gold:   #c9a84c;
-  }
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Noor Hasan is a business operations and strategy professional focused on scalable operations, revenue operations, process improvement and data-led execution.">
+  <meta name="theme-color" content="#101d2b">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Noor Hasan | Business Operations & Strategy">
+  <meta property="og:description" content="Building scalable business operations through structured execution, financial discipline and data-led decisions.">
+  <title>Noor Hasan | Business Operations & Strategy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#172536;--muted:#647386;--paper:#f6f5f1;--white:#fff;--line:#e2e5e7;--accent:#167c80;--accent-dark:#105d62;--soft:#eaf2f0;--night:#101d2b;--max:1120px}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:88px}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.65}
+    a{color:inherit}
+    a:focus-visible,button:focus-visible{outline:3px solid #d49a3a;outline-offset:3px}
+    .skip{position:absolute;left:-9999px;top:1rem;background:#fff;padding:.7rem 1rem;z-index:20}
+    .skip:focus{left:1rem}
+    .wrap{width:min(calc(100% - 48px),var(--max));margin-inline:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(246,245,241,.94);backdrop-filter:blur(14px);border-bottom:1px solid rgba(226,229,231,.9)}
+    .nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{text-decoration:none;font-family:Manrope,sans-serif;font-weight:800;letter-spacing:-.04em;font-size:1.12rem}
+    .navlinks{display:flex;align-items:center;gap:26px}
+    .navlinks a{text-decoration:none;color:var(--muted);font-size:.86rem;font-weight:600}
+    .navlinks a:hover{color:var(--accent)}
+    .hero{padding:112px 0 96px;background:var(--night);color:#fff;position:relative;overflow:hidden}
+    .hero:after{content:"";position:absolute;width:560px;height:560px;border:1px solid rgba(255,255,255,.08);border-radius:50%;right:-140px;top:-220px;box-shadow:0 0 0 55px rgba(255,255,255,.025),0 0 0 110px rgba(255,255,255,.018)}
+    .hero-inner{position:relative;z-index:1;max-width:900px}
+    .eyebrow{display:flex;align-items:center;gap:10px;text-transform:uppercase;letter-spacing:.16em;font-size:.72rem;font-weight:700;color:#8dd0c9}
+    .eyebrow:before{content:"";width:28px;height:1px;background:#8dd0c9}
+    h1,h2,h3{font-family:Manrope,sans-serif;line-height:1.12;letter-spacing:-.04em}
+    h1{font-size:clamp(2.8rem,7vw,5.8rem);margin:22px 0 20px;font-weight:800;max-width:850px}
+    h1 span{color:#8dd0c9}
+    .lead{font-size:clamp(1.05rem,2vw,1.25rem);color:#c3ccd4;max-width:700px;line-height:1.75}
+    .hero-tags{display:flex;flex-wrap:wrap;gap:9px;margin:28px 0 34px}
+    .hero-tags span{border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:7px 13px;font-size:.8rem;color:#dbe4e8}
+    .actions{display:flex;flex-wrap:wrap;gap:12px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 19px;border-radius:6px;text-decoration:none;font-weight:700;font-size:.9rem}
+    .btn-primary{background:#8dd0c9;color:#10232d}
+    .btn-primary:hover{background:#a6e0da}
+    .btn-secondary{border:1px solid rgba(255,255,255,.35);color:#fff}
+    .btn-secondary:hover{background:rgba(255,255,255,.08)}
+    section{padding:82px 0}
+    .section-head{max-width:720px;margin-bottom:34px}
+    .kicker{text-transform:uppercase;letter-spacing:.15em;color:var(--accent);font-size:.72rem;font-weight:800}
+    h2{font-size:clamp(2rem,4vw,3.2rem);margin:10px 0 14px}
+    .section-intro{color:var(--muted);font-size:1.03rem;margin:0}
+    .about-grid{display:grid;grid-template-columns:1.35fr .8fr;gap:56px;align-items:start}
+    .copy p{color:#465363;margin:0 0 18px}
+    .facts{background:#fff;border:1px solid var(--line);border-radius:10px;padding:24px}
+    .fact{padding:13px 0;border-bottom:1px solid var(--line)}
+    .fact:last-child{border:0;padding-bottom:0}
+    .fact:first-child{padding-top:0}
+    .fact small{display:block;color:var(--muted);text-transform:uppercase;letter-spacing:.1em;font-size:.68rem;font-weight:800;margin-bottom:4px}
+    .fact strong{font-weight:700}
+    .soft{background:var(--soft)}
+    .cap-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+    .cap{background:#fff;border:1px solid var(--line);border-radius:10px;padding:24px;transition:transform .2s,box-shadow .2s}
+    .cap:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(23,37,54,.07)}
+    .cap h3{font-size:1.05rem;letter-spacing:-.02em;margin:0 0 8px}
+    .cap p{color:var(--muted);font-size:.9rem;margin:0}
+    .timeline{border-left:1px solid #cbd5d8;margin-left:8px;padding-left:28px}
+    .role{position:relative;padding:0 0 34px}
+    .role:last-child{padding-bottom:0}
+    .role:before{content:"";position:absolute;left:-34px;top:7px;width:10px;height:10px;border-radius:50%;background:var(--accent);border:3px solid var(--paper);box-shadow:0 0 0 1px var(--accent)}
+    .role-top{display:flex;justify-content:space-between;gap:20px;align-items:baseline}
+    .role h3{font-size:1.12rem;margin:0}
+    .period{white-space:nowrap;color:var(--muted);font-size:.8rem}
+    .company{color:var(--accent-dark);font-weight:700;margin:5px 0 9px}
+    .role p{margin:0;color:#536171;max-width:790px}
+    .case-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+    .case{background:#fff;border:1px solid var(--line);border-radius:10px;padding:26px;transition:transform .2s,box-shadow .2s}
+    .case:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(23,37,54,.07)}
+    .case .label{color:var(--accent);font-size:.7rem;font-weight:800;text-transform:uppercase;letter-spacing:.12em}
+    .case h3{font-size:1.15rem;margin:10px 0}
+    .case p{color:var(--muted);font-size:.92rem;margin:0}
+    .pending{display:inline-block;margin-top:12px;padding:5px 9px;background:#fff4dc;color:#805817;border-radius:5px;font-size:.72rem;font-weight:700}
+    .skill-groups{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+    .skill-group h3{font-size:1rem;margin:0 0 13px}
+    .chips{display:flex;flex-wrap:wrap;gap:8px}
+    .chips span{background:#fff;border:1px solid var(--line);border-radius:5px;padding:7px 11px;font-size:.82rem;color:#405061}
+    .contact{background:var(--night);color:#fff;text-align:center}
+    .contact .section-head{margin-inline:auto}
+    .contact .section-intro{color:#c3ccd4}
+    .contact .actions{justify-content:center;margin-top:26px}
+    footer{padding:24px 0;background:#0b1520;color:#9eabb6;font-size:.78rem}
+    footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-  html { scroll-behavior: smooth; }
-
-  body {
-    font-family: 'DM Sans', sans-serif;
-    background: var(--cream);
-    color: var(--text);
-    overflow-x: hidden;
-  }
-
-  /* ── NOISE TEXTURE OVERLAY ── */
-  body::before {
-    content: '';
-    position: fixed; inset: 0;
-    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
-    pointer-events: none; z-index: 1000; opacity: 0.4;
-  }
-
-  /* ── SCROLLBAR ── */
-  ::-webkit-scrollbar { width: 4px; }
-  ::-webkit-scrollbar-track { background: var(--warm); }
-  ::-webkit-scrollbar-thumb { background: var(--teal); border-radius: 2px; }
-
-  /* ── NAV ── */
-  nav {
-    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
-    display: flex; justify-content: space-between; align-items: center;
-    padding: 1.2rem 4rem;
-    background: rgba(245,240,232,0.85);
-    backdrop-filter: blur(12px);
-    border-bottom: 1px solid var(--line);
-    transition: all 0.3s ease;
-  }
-  nav.scrolled {
-    padding: 0.8rem 4rem;
-    background: rgba(245,240,232,0.95);
-  }
-  .nav-logo {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 1.4rem; font-weight: 600;
-    color: var(--navy2); letter-spacing: 0.02em;
-    text-decoration: none;
-  }
-  .nav-links { display: flex; gap: 2.5rem; list-style: none; }
-  .nav-links a {
-    font-size: 0.78rem; font-weight: 500; letter-spacing: 0.1em;
-    text-transform: uppercase; color: var(--muted);
-    text-decoration: none; transition: color 0.2s;
-  }
-  .nav-links a:hover { color: var(--teal); }
-
-  /* ── HERO ── */
-  #hero {
-    min-height: 100vh;
-    display: grid; grid-template-columns: 1fr 1fr;
-    position: relative; overflow: hidden;
-  }
-
-  .hero-left {
-    display: flex; flex-direction: column; justify-content: center;
-    padding: 8rem 4rem 4rem 4rem;
-    position: relative; z-index: 2;
-  }
-
-
-
-  h1.hero-name {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: clamp(3.5rem, 6vw, 5.5rem);
-    font-weight: 700; line-height: 1.0;
-    color: var(--navy2);
-    opacity: 0; animation: fadeUp 0.8s ease 0.5s forwards;
-  }
-  h1.hero-name em {
-    font-style: italic; color: var(--teal); font-weight: 300;
-  }
-
-  .hero-title {
-    font-size: 1rem; font-weight: 400; color: var(--muted);
-    margin-top: 1rem; line-height: 1.6;
-    max-width: 420px;
-    opacity: 0; animation: fadeUp 0.8s ease 0.7s forwards;
-  }
-
-  .hero-strengths {
-    display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.2rem;
-    opacity: 0; animation: fadeUp 0.8s ease 0.85s forwards;
-  }
-  .hero-strengths span {
-    padding: 0.3rem 0.85rem; font-size: 0.75rem; font-weight: 500;
-    color: var(--teal); border: 1px solid rgba(13,115,119,0.4);
-    letter-spacing: 0.03em;
-  }
-
-  .hero-stats {
-    display: flex; gap: 2.5rem; margin-top: 3rem;
-    opacity: 0; animation: fadeUp 0.8s ease 0.9s forwards;
-  }
-  .stat-item { display: flex; flex-direction: column; gap: 0.2rem; }
-  .stat-num {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 2.2rem; font-weight: 700; color: var(--navy2); line-height: 1;
-  }
-  .stat-num span { font-size: 1rem; color: var(--teal); }
-  .stat-label { font-size: 0.72rem; color: var(--muted); letter-spacing: 0.05em; text-transform: uppercase; }
-
-  .hero-cta {
-    display: flex; gap: 1rem; margin-top: 2.5rem;
-    opacity: 0; animation: fadeUp 0.8s ease 1.1s forwards;
-  }
-  .btn-primary {
-    padding: 0.85rem 2rem; font-size: 0.8rem; font-weight: 600;
-    letter-spacing: 0.08em; text-transform: uppercase;
-    background: var(--navy2); color: var(--cream);
-    border: none; cursor: pointer; text-decoration: none;
-    transition: all 0.3s ease; position: relative; overflow: hidden;
-  }
-  .btn-primary::after {
-    content: ''; position: absolute; inset: 0;
-    background: var(--teal); transform: translateX(-101%);
-    transition: transform 0.3s ease;
-  }
-  .btn-primary:hover::after { transform: translateX(0); }
-  .btn-primary span { position: relative; z-index: 1; }
-  .btn-outline {
-    padding: 0.85rem 2rem; font-size: 0.8rem; font-weight: 600;
-    letter-spacing: 0.08em; text-transform: uppercase;
-    background: transparent; color: var(--navy2);
-    border: 1.5px solid var(--navy2); cursor: pointer; text-decoration: none;
-    transition: all 0.3s ease;
-  }
-  .btn-outline:hover { background: var(--navy2); color: var(--cream); }
-
-  .hero-right {
-    position: relative; display: flex; align-items: center; justify-content: center;
-    overflow: hidden;
-  }
-  .hero-bg-block {
-    position: absolute; inset: 0;
-    background: linear-gradient(135deg, var(--navy2) 0%, #0d4a4d 100%);
-  }
-  .hero-pattern {
-    position: absolute; inset: 0; opacity: 0.06;
-    background-image: repeating-linear-gradient(
-      45deg, var(--cream) 0, var(--cream) 1px, transparent 0, transparent 50%
-    );
-    background-size: 20px 20px;
-  }
-  .hero-float-card {
-    position: relative; z-index: 2;
-    background: rgba(245,240,232,0.08);
-    backdrop-filter: blur(20px);
-    border: 1px solid rgba(245,240,232,0.15);
-    padding: 2.5rem;
-    max-width: 320px; width: 90%;
-    opacity: 0; animation: fadeIn 1s ease 1.2s forwards;
-  }
-  .float-card-title {
-    font-family: 'DM Mono', monospace; font-size: 0.65rem;
-    color: var(--teal2); letter-spacing: 0.15em; text-transform: uppercase;
-    margin-bottom: 1.5rem;
-  }
-  .csuite-item {
-    display: flex; align-items: center; gap: 1rem;
-    padding: 0.8rem 0; border-bottom: 1px solid rgba(245,240,232,0.1);
-  }
-  .csuite-item:last-child { border-bottom: none; }
-  .csuite-dot {
-    width: 8px; height: 8px; border-radius: 50%;
-    background: var(--teal2); flex-shrink: 0;
-  }
-  .csuite-text { color: var(--cream); font-size: 0.85rem; font-weight: 400; }
-  .csuite-co { color: rgba(245,240,232,0.5); font-size: 0.75rem; margin-top: 0.15rem; }
-
-  /* ── SECTIONS COMMON ── */
-  section { padding: 6rem 4rem; }
-  .section-tag {
-    font-family: 'DM Mono', monospace; font-size: 0.7rem;
-    color: var(--teal); letter-spacing: 0.15em; text-transform: uppercase;
-    display: flex; align-items: center; gap: 0.8rem; margin-bottom: 1rem;
-  }
-  .section-tag::after { content: ''; flex: 1; height: 1px; background: var(--line); max-width: 60px; }
-  h2.section-title {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: clamp(2rem, 4vw, 3rem); font-weight: 700;
-    color: var(--navy2); line-height: 1.1; margin-bottom: 0.5rem;
-  }
-  h2.section-title em { font-style: italic; color: var(--teal); }
-
-  /* ── ABOUT ── */
-  #about { background: var(--warm); }
-  .about-grid {
-    display: grid; grid-template-columns: 1.2fr 1fr;
-    gap: 5rem; align-items: start; margin-top: 3rem;
-  }
-  .about-text p {
-    font-size: 1rem; line-height: 1.85; color: #3a3a4a;
-    margin-bottom: 1.2rem; font-weight: 300;
-  }
-  .about-text p strong { font-weight: 600; color: var(--navy2); }
-  .about-sidebar { display: flex; flex-direction: column; gap: 1.5rem; }
-  .info-block { border-left: 2px solid var(--teal); padding-left: 1.2rem; }
-  .info-label { font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin-bottom: 0.3rem; }
-  .info-value { font-size: 0.95rem; font-weight: 500; color: var(--navy2); }
-
-  /* ── ACHIEVEMENTS ── */
-  #achievements { background: var(--navy2); }
-  #achievements .section-tag { color: var(--teal2); }
-  #achievements .section-tag::after { background: rgba(255,255,255,0.1); }
-  #achievements h2.section-title { color: var(--cream); }
-  #achievements h2.section-title em { color: var(--teal2); }
-
-  .achievements-grid {
-    display: grid; grid-template-columns: repeat(4, 1fr);
-    gap: 1px; margin-top: 3rem;
-    background: rgba(255,255,255,0.08);
-    border: 1px solid rgba(255,255,255,0.08);
-  }
-  .ach-card {
-    background: var(--navy2); padding: 2rem 1.5rem;
-    transition: background 0.3s ease;
-    cursor: default;
-  }
-  .ach-card:hover { background: rgba(13,115,119,0.25); }
-  .ach-num {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 2.8rem; font-weight: 700;
-    color: var(--teal2); line-height: 1; margin-bottom: 0.5rem;
-  }
-  .ach-num sup { font-size: 1.2rem; }
-  .ach-desc { font-size: 0.82rem; color: rgba(245,240,232,0.7); line-height: 1.5; }
-  .ach-org { font-size: 0.7rem; color: var(--teal2); margin-top: 0.5rem; letter-spacing: 0.05em; }
-
-  /* ── EXPERIENCE ── */
-  #experience { background: var(--cream); }
-  .exp-timeline { margin-top: 3rem; position: relative; }
-  .exp-timeline::before {
-    content: ''; position: absolute; left: 0; top: 0; bottom: 0;
-    width: 1px; background: var(--line);
-  }
-  .exp-item {
-    padding: 0 0 3rem 2.5rem; position: relative;
-    opacity: 0; transform: translateX(-20px);
-    transition: all 0.6s ease;
-  }
-  .exp-item.visible { opacity: 1; transform: translateX(0); }
-  .exp-item::before {
-    content: ''; position: absolute; left: -4px; top: 6px;
-    width: 9px; height: 9px; border-radius: 50%;
-    background: var(--cream); border: 2px solid var(--teal);
-  }
-  .exp-item:first-child::before { background: var(--teal); }
-  .exp-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 0.3rem; }
-  .exp-role { font-size: 1.05rem; font-weight: 600; color: var(--navy2); }
-  .exp-period {
-    font-family: 'DM Mono', monospace; font-size: 0.7rem;
-    color: var(--muted); white-space: nowrap;
-  }
-  .exp-company { font-size: 0.85rem; color: var(--teal); font-weight: 500; margin-bottom: 1rem; }
-  .exp-bullets { list-style: none; display: flex; flex-direction: column; gap: 0.5rem; }
-  .exp-bullets li {
-    font-size: 0.88rem; color: #4a4a5a; line-height: 1.6;
-    padding-left: 1.2rem; position: relative;
-  }
-  .exp-bullets li::before {
-    content: '→'; position: absolute; left: 0;
-    color: var(--teal); font-size: 0.8rem;
-  }
-  .exp-bullets li strong { color: var(--navy2); font-weight: 600; }
-
-  /* ── PROJECTS ── */
-  #projects { background: var(--warm); }
-  .projects-grid {
-    display: grid; grid-template-columns: repeat(3, 1fr);
-    gap: 1.5rem; margin-top: 3rem;
-  }
-  .proj-card {
-    background: var(--cream); padding: 1.8rem;
-    border: 1px solid var(--line);
-    position: relative; overflow: hidden;
-    transition: all 0.3s ease;
-    opacity: 0; transform: translateY(20px);
-    transition: opacity 0.5s ease, transform 0.5s ease, box-shadow 0.3s ease, border-color 0.3s ease;
-  }
-  .proj-card.visible { opacity: 1; transform: translateY(0); }
-  .proj-card:hover {
-    box-shadow: 0 8px 32px rgba(13,115,119,0.12);
-    border-color: var(--teal);
-  }
-  .proj-card::before {
-    content: ''; position: absolute; top: 0; left: 0; right: 0;
-    height: 3px; background: linear-gradient(90deg, var(--teal), var(--teal2));
-    transform: scaleX(0); transform-origin: left;
-    transition: transform 0.3s ease;
-  }
-  .proj-card:hover::before { transform: scaleX(1); }
-  .proj-meta {
-    font-family: 'DM Mono', monospace; font-size: 0.65rem;
-    color: var(--teal); letter-spacing: 0.1em; text-transform: uppercase;
-    margin-bottom: 0.8rem;
-  }
-  .proj-title { font-size: 0.95rem; font-weight: 600; color: var(--navy2); margin-bottom: 0.8rem; line-height: 1.4; }
-  .proj-desc { font-size: 0.82rem; color: var(--muted); line-height: 1.65; }
-
-  /* ── SKILLS ── */
-  #skills { background: var(--cream); }
-  .skills-layout { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem 4rem; margin-top: 3rem; }
-  .skill-group { margin-bottom: 2rem; }
-  .skill-group-title {
-    font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase;
-    color: var(--teal); font-weight: 600; margin-bottom: 1rem;
-    padding-bottom: 0.5rem; border-bottom: 1px solid var(--line);
-  }
-  .skill-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; }
-  .skill-tag {
-    padding: 0.35rem 0.9rem; font-size: 0.78rem; font-weight: 500;
-    border: 1px solid var(--line); color: var(--navy2);
-    background: var(--warm); transition: all 0.2s ease; cursor: default;
-  }
-  .skill-tag:hover { background: var(--navy2); color: var(--cream); border-color: var(--navy2); }
-  .skill-tag.highlight { background: var(--teal); color: white; border-color: var(--teal); }
-
-
-
-  /* ── CONTACT ── */
-  #contact {
-    background: linear-gradient(135deg, var(--navy2) 0%, #0a3040 100%);
-    text-align: center; padding: 6rem 4rem;
-    position: relative; overflow: hidden;
-  }
-  #contact::before {
-    content: ''; position: absolute; inset: 0; opacity: 0.04;
-    background-image: repeating-linear-gradient(
-      0deg, var(--cream) 0, var(--cream) 1px, transparent 0, transparent 40px
-    ), repeating-linear-gradient(
-      90deg, var(--cream) 0, var(--cream) 1px, transparent 0, transparent 40px
-    );
-  }
-  #contact .section-tag { justify-content: center; color: var(--teal2); }
-  #contact .section-tag::after { display: none; }
-  #contact h2.section-title { color: var(--cream); margin-bottom: 1rem; }
-  #contact h2.section-title em { color: var(--teal2); }
-  .contact-sub { font-size: 1rem; color: rgba(245,240,232,0.6); max-width: 480px; margin: 0 auto 3rem; line-height: 1.7; font-weight: 300; }
-  .contact-links { display: flex; justify-content: center; gap: 1.5rem; flex-wrap: wrap; }
-  .contact-link {
-    display: flex; align-items: center; gap: 0.6rem;
-    padding: 0.9rem 1.8rem; font-size: 0.82rem; font-weight: 500;
-    color: var(--cream); border: 1px solid rgba(245,240,232,0.2);
-    text-decoration: none; letter-spacing: 0.05em;
-    transition: all 0.3s ease; background: rgba(255,255,255,0.04);
-  }
-  .contact-link:hover { background: var(--teal); border-color: var(--teal); }
-
-  /* ── FOOTER ── */
-  footer {
-    background: var(--navy); text-align: center;
-    padding: 1.5rem; font-size: 0.72rem;
-    color: rgba(245,240,232,0.3); letter-spacing: 0.05em;
-  }
-
-  /* ── ANIMATIONS ── */
-  @keyframes fadeUp {
-    from { opacity: 0; transform: translateY(24px); }
-    to   { opacity: 1; transform: translateY(0); }
-  }
-  @keyframes fadeIn {
-    from { opacity: 0; } to { opacity: 1; }
-  }
-
-  /* ── RESPONSIVE ── */
-  @media (max-width: 900px) {
-    nav { padding: 1rem 1.5rem; }
-    nav.scrolled { padding: 0.7rem 1.5rem; }
-    .nav-links { display: none; }
-    #hero { grid-template-columns: 1fr; }
-    .hero-left { padding: 7rem 1.5rem 3rem; }
-    .hero-right { min-height: 320px; }
-    section { padding: 4rem 1.5rem; }
-    .about-grid { grid-template-columns: 1fr; gap: 2.5rem; }
-    .achievements-grid { grid-template-columns: repeat(2, 1fr); }
-    .projects-grid { grid-template-columns: 1fr; }
-    .skills-layout { grid-template-columns: 1fr; gap: 2rem; }
-    .hero-stats { gap: 1.5rem; }
-  }
-</style>
+    .impact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:24px}
+    .impact-card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:24px;box-shadow:0 8px 24px rgba(23,37,54,.035)}
+    .impact-card strong{display:block;font:800 clamp(1.45rem,3vw,2rem) Manrope,sans-serif;letter-spacing:-.05em;color:var(--accent-dark);margin-bottom:8px}
+    .impact-card span{display:block;color:var(--muted);font-size:.86rem}
+    .status-dot{width:8px;height:8px;background:#8dd0c9;border-radius:50%;box-shadow:0 0 0 5px rgba(141,208,201,.13)}
+    .nav-disclosure{display:none}
+    .nav-disclosure summary{list-style:none;cursor:pointer;width:44px;height:42px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:5px;border:1px solid var(--line);background:#fff;border-radius:8px;padding:9px;color:var(--ink)}
+    .nav-disclosure summary::-webkit-details-marker{display:none}
+    .nav-disclosure summary span{display:block;width:18px;height:2px;background:currentColor;border-radius:2px}
+    .contact .actions{gap:12px}
+    @media(max-width:760px){.impact-grid{grid-template-columns:1fr 1fr}}
+    @media(max-width:420px){.impact-grid{grid-template-columns:1fr}}
+    @media(max-width:760px){
+      .wrap{width:min(calc(100% - 36px),var(--max))}
+      .nav-disclosure{display:block;position:relative}
+      .navlinks{display:none;position:absolute;top:calc(100% + 16px);right:18px;min-width:220px;background:var(--paper);padding:18px;border:1px solid var(--line);border-radius:10px;box-shadow:0 18px 24px rgba(16,29,43,.12);flex-direction:column;align-items:flex-start;gap:16px}
+      .nav-disclosure[open] + .navlinks{display:flex}
+      .hero{padding:78px 0 68px}
+      section{padding:62px 0}
+      .about-grid,.cap-grid,.case-grid,.skill-groups{grid-template-columns:1fr;gap:16px}
+      .about-grid{gap:28px}
+      .role-top{display:block}
+      .period{display:block;margin-top:5px}
+      footer .wrap{display:block}
+    }
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+  </style>
 </head>
 <body>
-
-<!-- NAV -->
-<nav id="navbar">
-  <a href="#hero" class="nav-logo">Noor Hasan</a>
-  <ul class="nav-links">
-    <li><a href="#about">About</a></li>
-    <li><a href="#achievements">Achievements</a></li>
-    <li><a href="#experience">Experience</a></li>
-    <li><a href="#projects">Projects</a></li>
-    <li><a href="#skills">Skills</a></li>
-    <li><a href="#contact">Contact</a></li>
-  </ul>
-</nav>
-
-<!-- HERO -->
-<section id="hero">
-  <div class="hero-left">
-    <h1 class="hero-name">Noor<br/><em>Hasan</em></h1>
-    <p class="hero-title">Senior Operations & Strategy Leader with 12+ years scaling enterprise accounts, managing collections, and driving data-backed decisions across high-growth organizations.</p>
-
-    <div class="hero-strengths">
-      <span>Operations Leadership</span>
-      <span>Business Strategy</span>
-      <span>Process Optimization</span>
-      <span>Executive Stakeholder Management</span>
-    </div>
-
-    <div class="hero-stats">
-      <div class="stat-item">
-        <div class="stat-num">12<span>+</span></div>
-        <div class="stat-label">Years Experience</div>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a class="brand" href="#top">Noor Hasan</a>
+      <details class="nav-disclosure">
+        <summary aria-label="Open navigation menu"><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></summary>
+      </details>
+      <div class="navlinks" id="navlinks">
+        <a href="#about">About</a><a href="#impact">Impact</a><a href="#capabilities">Capabilities</a><a href="#experience">Experience</a><a href="#work">Projects</a><a href="#contact">Contact</a>
       </div>
-      <div class="stat-item">
-        <div class="stat-num">₹10<span>Cr+</span></div>
-        <div class="stat-label">Monthly Portfolio</div>
-      </div>
-      <div class="stat-item">
-        <div class="stat-num">5<span>+</span></div>
-        <div class="stat-label">C-Suite Partners</div>
-      </div>
-    </div>
-
-    <div class="hero-cta">
-      <a href="#experience" class="btn-primary"><span>View Experience</span></a>
-      <a href="#contact" class="btn-outline">Get in Touch</a>
-    </div>
-  </div>
-
-  <div class="hero-right">
-    <div class="hero-bg-block"></div>
-    <div class="hero-pattern"></div>
-    <div class="hero-float-card">
-      <div class="float-card-title">C-Suite Collaboration</div>
-      <div class="csuite-item">
-        <div class="csuite-dot"></div>
-        <div>
-          <div class="csuite-text">COO & CFO</div>
-          <div class="csuite-co">Meddo Health</div>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap hero-inner">
+        <div class="eyebrow"><span class="status-dot"></span> Business Operations · Strategy · Transformation</div>
+        <h1>Turning operational complexity into <span>business momentum.</span></h1>
+        <p class="lead">I’m Noor Hasan, a business operations professional focused on building scalable systems through structured execution, financial discipline, process improvement and data-led decisions.</p>
+        <div class="hero-tags" aria-label="Areas of focus">
+          <span>Business Operations</span><span>Strategy & Execution</span><span>Revenue Operations</span><span>Process Improvement</span>
+        </div>
+        <div class="actions">
+          <a class="btn btn-secondary" href="#experience">Explore Experience</a>
+          <a class="btn btn-secondary" href="https://www.linkedin.com/in/noor-hasan7" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a>
         </div>
       </div>
-      <div class="csuite-item">
-        <div class="csuite-dot"></div>
-        <div>
-          <div class="csuite-text">CEO & CRO</div>
-          <div class="csuite-co">FuelBuddy</div>
+    </section>
+
+    <section id="about">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">01 / About</div><h2>Strategy grounded in execution.</h2><p class="section-intro">A cross-industry operations career spanning healthcare, health-tech, fuel-tech, e-commerce and logistics.</p></div>
+        <div class="about-grid">
+          <div class="copy">
+            <p>Over the course of my career, I have worked across business operations, enterprise account management, financial operations, collections, process design and performance reporting.</p>
+            <p>My approach is to bring clarity to complex operating environments: define ownership, establish measurable processes, improve visibility through reporting, and build routines that help teams execute consistently.</p>
+            <p>I enjoy working at the intersection of business strategy and day-to-day operations—translating priorities into practical systems, better decisions and stronger operating discipline.</p>
+          </div>
+          <aside class="facts" aria-label="Professional overview">
+            <div class="fact"><small>Current role</small><strong>Operations Manager · Jobizo</strong></div>
+            <div class="fact"><small>Focus</small><strong>Business Operations & Strategy</strong></div>
+            <div class="fact"><small>Experience</small><strong>12+ years across multiple industries</strong></div>
+            <div class="fact"><small>Location</small><strong>Delhi NCR, India</strong></div>
+          </aside>
         </div>
       </div>
-      <div class="csuite-item">
-        <div class="csuite-dot"></div>
-        <div>
-          <div class="csuite-text">Founder & CEO</div>
-          <div class="csuite-co">MyFuels</div>
+    </section>
+
+
+    <section id="impact">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">02 / Selected Impact</div><h2>Outcomes across growth, finance and operations.</h2><p class="section-intro">Career highlights as stated in the updated resume.</p></div>
+        <div class="impact-grid">
+          <article class="impact-card"><strong>₹0 → ₹1.5 Cr</strong><span>Monthly enterprise revenue scaled in 3 months · MyFuels</span></article>
+          <article class="impact-card"><strong>₹80 Cr → ₹120 Cr</strong><span>Revenue growth · FuelBuddy</span></article>
+          <article class="impact-card"><strong>₹25 Cr → ₹10 Cr</strong><span>Outstanding debtor reduction · FuelBuddy</span></article>
+          <article class="impact-card"><strong>35%</strong><span>Team productivity increase · Meddo Health</span></article>
+          <article class="impact-card"><strong>15,000+</strong><span>Payment discrepancy cases resolved · Foodpanda</span></article>
+          <article class="impact-card"><strong>30-member</strong><span>Finance operations team led · Foodpanda</span></article>
         </div>
       </div>
-      <div class="csuite-item">
-        <div class="csuite-dot"></div>
-        <div>
-          <div class="csuite-text">CBO</div>
-          <div class="csuite-co">Jobizo</div>
+    </section>
+
+    <section class="soft" id="capabilities">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">03 / Capabilities</div><h2>Where I create value.</h2><p class="section-intro">A practical mix of operating leadership, commercial understanding and analytical execution.</p></div>
+        <div class="cap-grid">
+          <article class="cap"><h3>Business Operations</h3><p>Operating rhythms, cross-functional coordination, SOPs, service delivery and process ownership.</p></article>
+          <article class="cap"><h3>Strategy & Execution</h3><p>Translating business priorities into plans, milestones, accountability and measurable outcomes.</p></article>
+          <article class="cap"><h3>Revenue Operations</h3><p>Enterprise account operations, revenue visibility, commercial processes and performance tracking.</p></article>
+          <article class="cap"><h3>Financial Operations</h3><p>Receivables, reconciliation, collections processes, financial coordination and reporting.</p></article>
+          <article class="cap"><h3>Analytics & Reporting</h3><p>MIS, KPI frameworks, management dashboards and decision-support reporting.</p></article>
+          <article class="cap"><h3>Process Automation</h3><p>Workflow improvement, documentation and practical automation to reduce manual effort.</p></article>
         </div>
       </div>
-    </div>
-  </div>
-</section>
+    </section>
 
-<!-- ABOUT -->
-<section id="about">
-  <div class="section-tag">About Me</div>
-  <h2 class="section-title">Strategy. Operations.<br/><em>Results.</em></h2>
-  <div class="about-grid">
-    <div class="about-text">
-      <p>I'm a <strong>Senior Operations & Strategy professional</strong> based in New Delhi with over 12 years of experience across fuel-tech, health-tech, food-tech, and healthcare staffing industries. My career has been built on one principle: turning operational complexity into measurable growth.</p>
-      <p>I've managed <strong>enterprise revenue portfolios of Rs.10 Cr+</strong> monthly, scaled accounts from zero to Rs.1.5 Cr in 90 days, and led debtor reduction initiatives that moved the needle from Rs.25 Cr to Rs.10 Cr. I don't just report numbers — I build the systems that generate them.</p>
-      <p>What sets me apart is my ability to operate at both the <strong>strategic and execution level</strong> simultaneously. I've partnered directly with CEOs, COOs, CFOs, CROs, and CBOs while also rolling up my sleeves to build dashboards, reconcile discrepancies, and migrate entire operations with zero downtime.</p>
-      <p>I've supported <strong>financial due diligence and investor reporting</strong> across four organizations, bringing credibility and structure at critical business milestones.</p>
-    </div>
-    <div class="about-sidebar">
-      <div class="info-block">
-        <div class="info-label">Location</div>
-        <div class="info-value">New Delhi, India</div>
-      </div>
-      <div class="info-block">
-        <div class="info-label">Current Role</div>
-        <div class="info-value">Operations Manager, Jobizo</div>
-      </div>
-      <div class="info-block">
-        <div class="info-label">Industries</div>
-        <div class="info-value">Fuel-Tech · Health-Tech · Food-Tech · Healthcare Staffing</div>
-      </div>
-      <div class="info-block">
-        <div class="info-label">Key Clients Managed</div>
-        <div class="info-value">Amazon · Flipkart · Swiggy · Blinkit · Varun Beverages · Jindal Steel</div>
-      </div>
-      <div class="info-block">
-        <div class="info-label">Email</div>
-        <div class="info-value"><a href="mailto:noor85570@gmail.com" style="color:var(--teal);text-decoration:none;">noor85570@gmail.com</a></div>
-      </div>
-      <div class="info-block">
-        <div class="info-label">LinkedIn</div>
-        <div class="info-value"><a href="https://linkedin.com/in/noor-hasan7" target="_blank" style="color:var(--teal);text-decoration:none;">linkedin.com/in/noor-hasan7</a></div>
-      </div>
-      <div class="info-block">
-        <div class="info-label">Portfolio</div>
-        <div class="info-value"><a href="https://noorhasan7.github.io" target="_blank" style="color:var(--teal);text-decoration:none;">noorhasan7.github.io</a></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ACHIEVEMENTS -->
-<section id="achievements">
-  <div class="section-tag">By the Numbers</div>
-  <h2 class="section-title">What I've <em>Delivered</em></h2>
-  <div class="achievements-grid">
-    <div class="ach-card">
-      <div class="ach-num">₹0<sup>→</sup>1.5Cr</div>
-      <div class="ach-desc">Monthly revenue scaled in just 3 months through B2B partnerships at MyFuels</div>
-      <div class="ach-org">MyFuels · 2024</div>
-    </div>
-    <div class="ach-card">
-      <div class="ach-num">₹25<sup>→</sup>10Cr</div>
-      <div class="ach-desc">Outstanding debtors reduced across Projects D15 & D10 — two consecutive strategic initiatives</div>
-      <div class="ach-org">FuelBuddy · 2023</div>
-    </div>
-    <div class="ach-card">
-      <div class="ach-num">₹80<sup>→</sup>120Cr</div>
-      <div class="ach-desc">Revenue growth driven through strategic account management and C-suite alignment</div>
-      <div class="ach-org">FuelBuddy · 2023–24</div>
-    </div>
-    <div class="ach-card">
-      <div class="ach-num">35<sup>%</sup></div>
-      <div class="ach-desc">Team productivity increase through a performance-based incentive program</div>
-      <div class="ach-org">Meddo Health · 2022</div>
-    </div>
-    <div class="ach-card">
-      <div class="ach-num">15K<sup>+</sup></div>
-      <div class="ach-desc">Payment discrepancy cases resolved leading a 30-member cross-functional team</div>
-      <div class="ach-org">Foodpanda · 2018–19</div>
-    </div>
-    <div class="ach-card">
-      <div class="ach-num">₹10<sup>Cr+</sup></div>
-      <div class="ach-desc">Monthly enterprise revenue portfolio actively managed across marquee clients</div>
-      <div class="ach-org">FuelBuddy · 2023–24</div>
-    </div>
-    <div class="ach-card">
-      <div class="ach-num">4</div>
-      <div class="ach-desc">Organizations where I've supported investor reporting and financial due diligence</div>
-      <div class="ach-org">Foodpanda · Meddo · MyFuels · Jobizo</div>
-    </div>
-    <div class="ach-card">
-      <div class="ach-num">0</div>
-      <div class="ach-desc">Downtime during complete Gurgaon-to-Bangalore operational migration with 30-member team</div>
-      <div class="ach-org">Foodpanda · 2019</div>
-    </div>
-  </div>
-</section>
-
-<!-- EXPERIENCE -->
-<section id="experience">
-  <div class="section-tag">Career Timeline</div>
-  <h2 class="section-title">Work <em>Experience</em></h2>
-  <div class="exp-timeline">
-
-    <div class="exp-item">
-      <div class="exp-header">
-        <div class="exp-role">Operations Manager</div>
-        <div class="exp-period">01/2026 – Present</div>
-      </div>
-      <div class="exp-company">Jobizo · Gurgaon</div>
-      <ul class="exp-bullets">
-        <li>Manage end-to-end operations for a healthcare staffing marketplace; work closely with the <strong>CBO</strong> on strategy, executive reporting, and growth objectives.</li>
-        <li>Oversee <strong>collections and receivables management</strong>, ensuring timely recovery and financial hygiene across partner accounts.</li>
-        <li>Support financial due diligence and investor reporting — preparing data packs and operational performance summaries for stakeholders.</li>
-        <li>Built centralized <strong>Power BI dashboards</strong> tracking sales, ops, and financial KPIs; optimized fulfilment rates, staffing turnaround, and partner engagement.</li>
-      </ul>
-    </div>
-
-    <div class="exp-item">
-      <div class="exp-header">
-        <div class="exp-role">Lead Key Account Manager</div>
-        <div class="exp-period">07/2024 – 01/2026</div>
-      </div>
-      <div class="exp-company">MyFuels · Gurgaon</div>
-      <ul class="exp-bullets">
-        <li>Scaled enterprise accounts from <strong>Rs.0 to Rs.1.5 Cr monthly revenue within 3 months</strong>; worked directly with Founder & CEO on strategy and targets.</li>
-        <li>Managed B2B partnerships with Amazon, Flipkart, Swiggy, and Blinkit; implemented real-time data tracking for account performance and SLA compliance.</li>
-        <li>Negotiated contracts securing advantageous terms; contributed to financial due diligence and investor data reporting.</li>
-      </ul>
-    </div>
-
-    <div class="exp-item">
-      <div class="exp-header">
-        <div class="exp-role">Corporate Sales & Strategy Manager</div>
-        <div class="exp-period">08/2023 – 07/2024</div>
-      </div>
-      <div class="exp-company">FuelBuddy · Gurgaon</div>
-      <ul class="exp-bullets">
-        <li>Drove revenue from <strong>Rs.80 Cr to Rs.120 Cr</strong>; collaborated with CEO & CRO to define strategy, set targets, and present executive dashboards.</li>
-        <li>Managed Rs.7–10 Cr monthly accounts for Varun Beverages, Jindal Steel, Dalmia, Amazon, and Flipkart.</li>
-        <li>Led <strong>Project D15 & D10</strong> — reduced outstanding debtors from Rs.25 Cr to Rs.10 Cr through credit control, data-driven follow-ups, and finance-accounts coordination.</li>
-      </ul>
-    </div>
-
-    <div class="exp-item">
-      <div class="exp-header">
-        <div class="exp-role">Area Business Head</div>
-        <div class="exp-period">08/2019 – 07/2023</div>
-      </div>
-      <div class="exp-company">Meddo Health · Gurgaon</div>
-      <ul class="exp-bullets">
-        <li>Owned cluster <strong>P&L and revenue growth</strong>; partnered with COO & CFO on strategy, financial planning, and profitability.</li>
-        <li>Managed daily collections of Rs.5–10 Lac and monthly Rs.1–2 Cr; resolved 20–25% discrepancy gap through structured reconciliation.</li>
-        <li>Supported financial due diligence during restructuring; built in-house finance team and automated performance dashboards.</li>
-        <li>Designed performance incentive program that <strong>increased team productivity by 35%</strong>.</li>
-      </ul>
-    </div>
-
-    <div class="exp-item">
-      <div class="exp-header">
-        <div class="exp-role">Team Leader – Finance Operations</div>
-        <div class="exp-period">06/2015 – 08/2019</div>
-      </div>
-      <div class="exp-company">FoodPanda · Gurgaon</div>
-      <ul class="exp-bullets">
-        <li>Led <strong>30-member team</strong> resolving 15,000+ payment discrepancy cases; standardized reconciliation and improved vendor settlements.</li>
-        <li>Drove Gurgaon-to-Bangalore operational migration with <strong>zero downtime</strong>; automated accounts payable and supported investor reporting.</li>
-      </ul>
-    </div>
-
-  </div>
-</section>
-
-<!-- PROJECTS -->
-<section id="projects">
-  <div class="section-tag">Key Projects</div>
-  <h2 class="section-title">What I've <em>Built & Led</em></h2>
-  <div class="projects-grid">
-
-    <div class="proj-card">
-      <div class="proj-meta">MyFuels · Jul – Dec 2024</div>
-      <div class="proj-title">Business Expansion & Revenue Growth</div>
-      <div class="proj-desc">Launched B2B partnerships with Amazon, Flipkart, Tata & Swiggy; scaled from Rs.0 to Rs.1.5 Cr monthly revenue in 3 months through supply chain and delivery expansion.</div>
-    </div>
-
-    <div class="proj-card">
-      <div class="proj-meta">FuelBuddy · Oct – Dec 2023</div>
-      <div class="proj-title">Project D15 & D10 – Debtor Reduction Initiative</div>
-      <div class="proj-desc">Led two back-to-back initiatives reducing outstanding debtors from Rs.25 Cr to Rs.10 Cr via data-driven follow-ups, tighter credit control, and finance-accounts coordination.</div>
-    </div>
-
-    <div class="proj-card">
-      <div class="proj-meta">FuelBuddy · Aug – Oct 2023</div>
-      <div class="proj-title">Process Streamlining – Indus Projects</div>
-      <div class="proj-desc">Streamlined invoicing, supply coordination, and service delivery; reduced payment delays and enhanced operational transparency, resulting in stronger client relationships.</div>
-    </div>
-
-    <div class="proj-card">
-      <div class="proj-meta">Meddo Health · Nov 2022 – Mar 2023</div>
-      <div class="proj-title">Finance & Process Improvement Initiatives</div>
-      <div class="proj-desc">Built the in-house finance team; developed automated dashboards for sales and call center performance. Managed vendor settlements and receivables through organizational restructuring.</div>
-    </div>
-
-    <div class="proj-card">
-      <div class="proj-meta">Foodpanda · Jun – Aug 2019</div>
-      <div class="proj-title">Process Transition – Gurgaon to Bangalore</div>
-      <div class="proj-desc">Led end-to-end operational migration including team hiring, training, and knowledge transfer. Delivered zero-downtime transition with improved process documentation.</div>
-    </div>
-
-    <div class="proj-card">
-      <div class="proj-meta">Foodpanda · Sep 2018 – Jun 2019</div>
-      <div class="proj-title">Payment Discrepancy Resolution</div>
-      <div class="proj-desc">Led 30-member cross-functional team resolving 15,000+ payment discrepancy cases. Standardized reconciliation workflows and improved vendor trust through accurate settlements.</div>
-    </div>
-
-  </div>
-</section>
-
-<!-- SKILLS -->
-<section id="skills">
-  <div class="section-tag">Capabilities</div>
-  <h2 class="section-title">Skills & <em>Expertise</em></h2>
-  <div class="skills-layout">
-    <div>
-      <div class="skill-group">
-        <div class="skill-group-title">Analytics & Reporting</div>
-        <div class="skill-tags">
-          <span class="skill-tag highlight">Power BI</span>
-          <span class="skill-tag highlight">Advanced Excel</span>
-          <span class="skill-tag highlight">SQL</span>
-          <span class="skill-tag">KPI Dashboard Development</span>
-          <span class="skill-tag">Business Intelligence</span>
-          <span class="skill-tag">Operational Reporting</span>
+    <section id="experience">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">04 / Experience</div><h2>Career experience.</h2><p class="section-intro">Roles across high-growth and operationally complex businesses.</p></div>
+        <div class="timeline">
+          <article class="role"><div class="role-top"><h3>Operations Manager</h3><span class="period">January 2026 – Present</span></div><div class="company">Jobizo · Healthcare staffing</div><p>Working with the CBO on strategy, executive reporting and growth objectives. Building auto-refresh Power BI dashboards, automating staffing and collections workflows with GenAI tools, and supporting financial due diligence and investor reporting.</p></article>
+          <article class="role"><div class="role-top"><h3>Lead Key Account Manager</h3><span class="period">July 2024 – January 2026</span></div><div class="company">MyFuels · Fuel-tech</div><p>Scaled enterprise accounts from ₹0 to ₹1.5 Cr monthly revenue within 3 months; managed partnerships with Amazon, Flipkart, Swiggy and Blinkit, and worked with the Founder & CEO on strategy and targets.</p></article>
+          <article class="role"><div class="role-top"><h3>Corporate Sales & Strategy Manager</h3><span class="period">August 2023 – July 2024</span></div><div class="company">FuelBuddy · Fuel-tech</div><p>Drove revenue from ₹80 Cr to ₹120 Cr; managed ₹7–10 Cr monthly accounts and led Project D15 & D10, reducing outstanding debtors from ₹25 Cr to ₹10 Cr.</p></article>
+          <article class="role"><div class="role-top"><h3>Area Business Head</h3><span class="period">August 2019 – July 2023</span></div><div class="company">Meddo Health · Healthcare / Health-tech</div><p>Owned cluster P&amp;L and revenue growth; managed daily collections of ₹5–10 lakh and monthly collections of ₹1–2 Cr, built an in-house finance team and improved team productivity by 35%.</p></article>
+          <article class="role"><div class="role-top"><h3>Team Leader – Finance Operations</h3><span class="period">June 2015 – August 2019</span></div><div class="company">Foodpanda · E-commerce / Food-tech</div><p>Led a 30-member team resolving 15,000+ payment discrepancy cases; delivered the Gurgaon-to-Bangalore operational migration with zero downtime and supported accounts payable automation and investor reporting.</p></article>
+          <article class="role"><div class="role-top"><h3>Customer Service Associate</h3><span class="period">2014 – 2015</span></div><div class="company">Hero BPO</div><p>Earlier career experience in customer service operations.</p></article>
+          <article class="role"><div class="role-top"><h3>Customer Care Executive</h3><span class="period">2013 – 2014</span></div><div class="company">Serco BPO</div><p>Earlier career experience in customer care operations.</p></article>
         </div>
       </div>
-      <div class="skill-group">
-        <div class="skill-group-title">Strategy & Growth</div>
-        <div class="skill-tags">
-          <span class="skill-tag">Business Strategy</span>
-          <span class="skill-tag">Revenue Growth</span>
-          <span class="skill-tag">B2B Sales</span>
-          <span class="skill-tag">Process Optimization</span>
-          <span class="skill-tag">Data-Driven Decision Making</span>
-          <span class="skill-tag">Supply Chain Coordination</span>
+    </section>
+
+    <section class="soft" id="work">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">05 / Selected Projects</div><h2>Selected transformation work.</h2><p class="section-intro">Projects and outcomes summarized from the updated resume.</p></div>
+        <div class="case-grid">
+          <article class="case"><div class="label">MyFuels · Jul–Dec 2024</div><h3>Business expansion & revenue growth</h3><p>Launched B2B partnerships with Amazon, Flipkart, Tata and Swiggy; scaled enterprise accounts from ₹0 to ₹1.5 Cr monthly revenue in 3 months through supply chain and delivery expansion.</p></article>
+          <article class="case"><div class="label">FuelBuddy · Oct–Dec 2023</div><h3>Project D15 & D10 – debtor reduction</h3><p>Led two back-to-back initiatives reducing outstanding debtors from ₹25 Cr to ₹10 Cr through data-driven follow-ups, tighter credit control and finance-accounts coordination.</p></article>
+          <article class="case"><div class="label">FuelBuddy · Aug–Oct 2023</div><h3>Process streamlining – Indus Projects</h3><p>Streamlined invoicing, supply coordination and service delivery, reducing payment delays and improving operational transparency.</p></article>
+          <article class="case"><div class="label">Meddo Health · Nov 2022–Mar 2023</div><h3>Finance & process improvement</h3><p>Built an in-house finance team, developed automated sales and call-centre dashboards, and managed vendor settlements and receivables during restructuring.</p></article>
+          <article class="case"><div class="label">Foodpanda · Jun–Aug 2019</div><h3>Gurgaon-to-Bangalore process transition</h3><p>Led team hiring, training and knowledge transfer for an end-to-end operational migration, delivering a zero-downtime transition.</p></article>
+          <article class="case"><div class="label">Foodpanda · Sep 2018–Jun 2019</div><h3>Payment discrepancy resolution</h3><p>Led a 30-member cross-functional team resolving 15,000+ payment discrepancy cases and standardizing reconciliation workflows.</p></article>
         </div>
       </div>
-      <div class="skill-group">
-        <div class="skill-group-title">Finance & Collections</div>
-        <div class="skill-tags">
-          <span class="skill-tag highlight">Collections & Receivables</span>
-          <span class="skill-tag highlight">Credit Control</span>
-          <span class="skill-tag">P&L Management</span>
-          <span class="skill-tag">Vendor Management</span>
-          <span class="skill-tag">Financial Due Diligence</span>
-          <span class="skill-tag">Investor Reporting</span>
+    </section>
+
+    <section id="skills">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">06 / Tools & Skills</div><h2>Working toolkit.</h2></div>
+        <div class="skill-groups">
+          <div><h3>Analytics & Reporting</h3><div class="chips"><span>Advanced Excel</span><span>Power BI</span><span>SQL</span><span>MIS</span><span>KPI Dashboards</span><span>Google Sheets</span></div></div>
+          <div><h3>Operations & Business</h3><div class="chips"><span>Business Operations</span><span>Process Improvement</span><span>SOP Development</span><span>Enterprise Accounts</span><span>Stakeholder Management</span><span>P&amp;L Exposure</span></div></div>
+          <div><h3>Finance Operations</h3><div class="chips"><span>Collections</span><span>Receivables</span><span>Reconciliation</span><span>Credit Control</span><span>Investor Reporting</span></div></div>
+          <div><h3>Systems & Automation</h3><div class="chips"><span>Zoho Books</span><span>Workflow Automation</span><span>n8n</span><span>ChatGPT</span><span>Claude AI</span><span>GenAI Automation</span><span>AI-assisted Workflows</span><span>Process Documentation</span><span>Project Management</span><span>Due Diligence</span></div></div>
         </div>
       </div>
-      <div class="skill-group">
-        <div class="skill-group-title">GenAI & Automation</div>
-        <div class="skill-tags">
-          <span class="skill-tag highlight">Generative AI Tools</span>
-          <span class="skill-tag highlight">Workflow Automation</span>
-          <span class="skill-tag">AI-Assisted Reporting</span>
-          <span class="skill-tag">Process Automation</span>
-          <span class="skill-tag">ChatGPT / Claude</span>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">07 / Contact</div><h2>Let’s connect.</h2><p class="section-intro">Open to conversations around Business Operations, Strategy & Operations, Revenue Operations, PMO and Business Transformation.</p></div>
+        <div class="actions">
+          <a class="btn btn-secondary" href="mailto:noor85870@gmail.com">Email Noor</a>
+          <a class="btn btn-secondary" href="tel:+919958450565">Call +91 99584 50565</a>
+          <a class="btn btn-secondary" href="https://www.linkedin.com/in/noor-hasan7" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a>
         </div>
       </div>
-      <div class="skill-group">
-        <div class="skill-group-title">Leadership & Operations</div>
-        <div class="skill-tags">
-          <span class="skill-tag">Enterprise Account Management</span>
-          <span class="skill-tag">Cross-Functional Leadership</span>
-          <span class="skill-tag">Team Building & Hiring</span>
-          <span class="skill-tag">SOP Development</span>
-          <span class="skill-tag">Stakeholder Management</span>
-        </div>
-      </div>
-    </div>
+    </section>
+  </main>
+  <footer><div class="wrap"><span>© 2026 Noor Hasan</span><span>Business Operations · Strategy · Transformation</span></div></footer>
 
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section id="contact">
-  <div class="section-tag">Get In Touch</div>
-  <h2 class="section-title">Let's <em>Connect</em></h2>
-  <p class="contact-sub">Open to senior Operations, Strategy, and Business Development opportunities. Feel free to reach out for collaborations or conversations.</p>
-  <div class="contact-links">
-    <a href="mailto:noor85570@gmail.com" class="contact-link">
-      <span>✉</span> noor85570@gmail.com
-    </a>
-    <a href="tel:+919958455065" class="contact-link">
-      <span>✆</span> +91-9958455065
-    </a>
-    <a href="https://linkedin.com/in/noor-hasan7" target="_blank" class="contact-link">
-      <span>in</span> linkedin.com/in/noor-hasan7
-    </a>
-    <a href="https://noorhasan7.github.io" target="_blank" class="contact-link">
-      <span>⬡</span> noorhasan7.github.io
-    </a>
-  </div>
-</section>
-
-<footer>
-  © 2026 Noor Hasan · New Delhi, India
-</footer>
-
-<script>
-  // Navbar scroll effect
-  const navbar = document.getElementById('navbar');
-  window.addEventListener('scroll', () => {
-    navbar.classList.toggle('scrolled', window.scrollY > 50);
-  });
-
-  // Scroll-triggered animations
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach((entry, i) => {
-      if (entry.isIntersecting) {
-        setTimeout(() => entry.target.classList.add('visible'), i * 80);
-      }
-    });
-  }, { threshold: 0.1 });
-
-  document.querySelectorAll('.exp-item, .proj-card').forEach(el => observer.observe(el));
-
-  // Stagger project cards
-  document.querySelectorAll('.proj-card').forEach((card, i) => {
-    card.style.transitionDelay = `${i * 0.08}s`;
-  });
-</script>
 </body>
 </html>
-
